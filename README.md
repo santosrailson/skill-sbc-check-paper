@@ -20,6 +20,7 @@ A skill se chama `pesquisa-sbc`. Ela traz um verificador automático (`checar_te
 8. [Como personalizar](#8-como-personalizar)
 9. [Limites e boas práticas](#9-limites-e-boas-práticas)
 10. [Como contribuir](#10-como-contribuir)
+11. [Licença](#11-licença)
 
 ---
 
@@ -234,6 +235,7 @@ Linhas que começam com `#` são comentários.
 ```text
 skill-sbc-check-paper/
 ├── README.md                    este arquivo
+├── LICENSE                      licença MIT
 ├── pesquisa-sbc/                a skill (é esta pasta que vai para ~/.claude/skills/)
 │   ├── SKILL.md                 instruções principais: modos, procedimento, relatório, integridade
 │   ├── references/
@@ -305,3 +307,9 @@ Se a contribuição mexer no verificador, rode-o no exemplo antes de enviar e co
 python3 pesquisa-sbc/scripts/checar_texto.py exemplos/texto-com-erros.tex \
   --termos exemplos/termos.txt --ingles exemplos/ingles.txt
 ```
+
+---
+
+## 11. Licença
+
+Distribuída sob a [licença MIT](LICENSE). Você pode usar, copiar, modificar e redistribuir a skill, inclusive em projetos próprios, desde que mantenha o aviso de direitos autorais e a licença. A skill é fornecida "como está", sem garantias.
