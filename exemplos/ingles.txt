@@ -1,0 +1,3 @@
+# Termos em inglês que devem aparecer em itálico.
+lease
+switch

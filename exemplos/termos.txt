@@ -1,0 +1,2 @@
+# Um grupo por linha; o termo preferido vem primeiro.
+controladora | controlador
